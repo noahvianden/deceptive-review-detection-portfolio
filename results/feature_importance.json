@@ -1,0 +1,260 @@
+{
+  "raw_text_hybrid_svm": {
+    "non_deceptive_indicators": [
+      {
+        "feature": "char_ngrams__...",
+        "weight": -9.946004885160736
+      },
+      {
+        "feature": "pos_ngrams__NNP",
+        "weight": -9.702185559601599
+      },
+      {
+        "feature": "word_ngrams__but",
+        "weight": -8.89015302495133
+      },
+      {
+        "feature": "pos_ngrams__IN NNP",
+        "weight": -7.896099223868946
+      },
+      {
+        "feature": "style__token_count",
+        "weight": -7.658178982138335
+      },
+      {
+        "feature": "char_ngrams__....",
+        "weight": -6.560727942458223
+      },
+      {
+        "feature": "pos_ngrams__IN DT NNP",
+        "weight": -6.553622300642956
+      },
+      {
+        "feature": "pos_ngrams__VBN RB",
+        "weight": -6.341441266505545
+      },
+      {
+        "feature": "pos_ngrams__VBN IN PRP",
+        "weight": -6.001872011774458
+      },
+      {
+        "feature": "lemma_ngrams__order",
+        "weight": -5.988588786558181
+      },
+      {
+        "feature": "pos_ngrams__IN NN NNS",
+        "weight": -5.963035121763865
+      },
+      {
+        "feature": "lemma_ngrams__chain",
+        "weight": -5.933628628350687
+      },
+      {
+        "feature": "pos_ngrams__CC PRP VBZ",
+        "weight": -5.903992571793718
+      },
+      {
+        "feature": "pos_ngrams__JJ IN NNS",
+        "weight": -5.65390420733752
+      },
+      {
+        "feature": "pos_ngrams__NN VBZ TO",
+        "weight": -5.4965803416563705
+      }
+    ],
+    "deceptive_indicators": [
+      {
+        "feature": "lemma_ngrams__really",
+        "weight": 8.835073335835528
+      },
+      {
+        "feature": "lemma_ngrams__me",
+        "weight": 8.369305647215937
+      },
+      {
+        "feature": "lemma_ngrams__http",
+        "weight": 8.02919583611136
+      },
+      {
+        "feature": "word_ngrams__http",
+        "weight": 8.01631592673339
+      },
+      {
+        "feature": "pos_ngrams__NNP NNP NNP",
+        "weight": 8.00218704967294
+      },
+      {
+        "feature": "word_ngrams__It",
+        "weight": 7.4009448244042
+      },
+      {
+        "feature": "word_ngrams__me",
+        "weight": 7.289009632283557
+      },
+      {
+        "feature": "word_ngrams__really",
+        "weight": 7.165669256909495
+      },
+      {
+        "feature": "lemma_ngrams__quality",
+        "weight": 7.14756024544197
+      },
+      {
+        "feature": "lemma_ngrams__this",
+        "weight": 7.146227428080999
+      },
+      {
+        "feature": "lemma_ngrams__be",
+        "weight": 6.854073278788708
+      },
+      {
+        "feature": "word_ngrams__This",
+        "weight": 6.847816096391769
+      },
+      {
+        "feature": "word_ngrams__But",
+        "weight": 6.612588875693401
+      },
+      {
+        "feature": "pos_ngrams__VBZ RB JJ",
+        "weight": 6.601973861623274
+      },
+      {
+        "feature": "pos_ngrams__VBP IN DT",
+        "weight": 6.4861815222057135
+      }
+    ]
+  },
+  "lemma_pos_style_logreg": {
+    "non_deceptive_indicators": [
+      {
+        "feature": "lemma_ngrams__order",
+        "weight": -2.464997145987039
+      },
+      {
+        "feature": "pos_ngrams__NNP",
+        "weight": -2.355555252304792
+      },
+      {
+        "feature": "lemma_ngrams__but",
+        "weight": -1.9432644903552052
+      },
+      {
+        "feature": "lemma_ngrams__year",
+        "weight": -1.9369338089556984
+      },
+      {
+        "feature": "lemma_ngrams__use a",
+        "weight": -1.89508859118472
+      },
+      {
+        "feature": "lemma_ngrams__not",
+        "weight": -1.877956348873469
+      },
+      {
+        "feature": "lemma_ngrams__chain",
+        "weight": -1.8335787977550728
+      },
+      {
+        "feature": "pos_ngrams__IN NNP",
+        "weight": -1.7931628510666733
+      },
+      {
+        "feature": "lemma_ngrams__again",
+        "weight": -1.7870958887527384
+      },
+      {
+        "feature": "lemma_ngrams__shoe",
+        "weight": -1.7867579547218813
+      },
+      {
+        "feature": "pos_ngrams__IN DT NNP",
+        "weight": -1.6818239664273562
+      },
+      {
+        "feature": "lemma_ngrams__fit",
+        "weight": -1.5781415223503363
+      },
+      {
+        "feature": "lemma_ngrams__love this",
+        "weight": -1.5522383746476933
+      },
+      {
+        "feature": "lemma_ngrams__wish",
+        "weight": -1.5511172135343005
+      },
+      {
+        "feature": "lemma_ngrams__little",
+        "weight": -1.543248701374482
+      }
+    ],
+    "deceptive_indicators": [
+      {
+        "feature": "lemma_ngrams__really",
+        "weight": 3.9311068892203136
+      },
+      {
+        "feature": "lemma_ngrams__quality",
+        "weight": 3.392721784953272
+      },
+      {
+        "feature": "lemma_ngrams__http",
+        "weight": 3.040654896703681
+      },
+      {
+        "feature": "lemma_ngrams__this",
+        "weight": 2.9036543179583574
+      },
+      {
+        "feature": "lemma_ngrams__me",
+        "weight": 2.833245113079942
+      },
+      {
+        "feature": "lemma_ngrams__be",
+        "weight": 2.536155311061755
+      },
+      {
+        "feature": "lemma_ngrams__awesome",
+        "weight": 2.1123248665394363
+      },
+      {
+        "feature": "lemma_ngrams__look",
+        "weight": 2.072093144693447
+      },
+      {
+        "feature": "lemma_ngrams__product",
+        "weight": 2.068058813591099
+      },
+      {
+        "feature": "lemma_ngrams__it have",
+        "weight": 1.9970294874701453
+      },
+      {
+        "feature": "lemma_ngrams__www",
+        "weight": 1.8785138862460284
+      },
+      {
+        "feature": "lemma_ngrams__my friend",
+        "weight": 1.8553637870480857
+      },
+      {
+        "feature": "lemma_ngrams__cool",
+        "weight": 1.8204535509008892
+      },
+      {
+        "feature": "lemma_ngrams__any",
+        "weight": 1.8101024762961506
+      },
+      {
+        "feature": "lemma_ngrams__http www",
+        "weight": 1.780518667631219
+      }
+    ]
+  },
+  "stacked_hybrid_meta_weights": {
+    "word_char_linear_svm": 0.09559508271285254,
+    "lemma_pos_style_logreg": 1.5175824439703838,
+    "latent_semantic_logreg": 1.3016742547942106,
+    "raw_text_hybrid_svm": 0.021425345432483818
+  }
+}

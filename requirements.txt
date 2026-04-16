@@ -1,0 +1,7 @@
+numpy
+scikit-learn
+scipy
+joblib
+threadpoolctl
+huggingface-hub
+nltk
